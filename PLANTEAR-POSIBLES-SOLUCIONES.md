@@ -1,0 +1,1 @@
+Plantear posibles soluciones
